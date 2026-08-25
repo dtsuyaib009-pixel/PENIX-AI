@@ -1,0 +1,6 @@
+{
+  "name": "পেনিস AI",
+  "description": "হ্যান্ডস-ফ্রি ভয়েস কমান্ড ও ফোন নিয়ন্ত্রণের আধুনিক এআই সহকারী।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

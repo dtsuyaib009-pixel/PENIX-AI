@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">পেনিস AI</string>
+    <string name="assistant_title">পেনিস এআই সহকারী</string>
+    <string name="assistant_tagline">হ্যান্ডস-ফ্রি স্মার্ট ভয়েস কন্ট্রোল</string>
+    <string name="tap_to_speak">কথা বলতে স্পর্শ করুন</string>
+    <string name="listening_prompt">শুনছি... বলুন</string>
+    <string name="thinking_prompt">ভাবছি ও কমান্ড প্রস্তুত করছি...</string>
+    <string name="hands_free_active">হ্যান্ডস-ফ্রি মোড চালু আছে</string>
+</resources>
